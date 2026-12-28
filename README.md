@@ -1,8 +1,8 @@
 <h1 align="center">Elmostafa Khartiti</h1>
 
 <p align="center">
-  <b>DevOps-focused software engineering student at 1337 School (UM6P), Morocco</b><br>
-  Open to internship opportunities
+  <b>Software engineering student at 1337 School (UM6P), Morocco</b><br>
+  Systems programming · Web platforms · DevOps · AI
 </p>
 
 <p align="center">
@@ -13,7 +13,14 @@
 
 ### About me
 
-I build the part between the code and the user: containers, reverse proxies, monitoring and backups. My foundation is C, C++ and Linux systems programming.
+I like to know how software works at every level, from a system call in C to a web platform running on a server. At 1337, I learn by building complete projects, alone and in teams.
+
+- **Systems and networking:** I co-wrote a Unix shell in C and built an IRC server in C++ that serves many clients over TCP.
+- **Web platforms:** I managed the five-person team behind DevUP, a project workspace built with React, NestJS and MySQL.
+- **DevOps and cloud:** I package, deploy and monitor applications with Docker, Nginx, Prometheus, Grafana and AWS.
+- **Artificial intelligence:** I build applications on large language models that answer from real documents.
+
+I speak Arabic, English and French. **I'm looking for an internship in software engineering, DevOps or AI.**
 
 ### Featured projects
 
