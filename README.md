@@ -18,7 +18,7 @@ I like to know how software works at every level, from a system call in C to a w
 - **Systems and networking:** I co-wrote a Unix shell in C and built an IRC server in C++ that serves many clients over TCP.
 - **Web platforms:** I managed the five-person team behind DevUP, a project workspace built with React, NestJS and MySQL.
 - **DevOps and cloud:** I package, deploy and monitor applications with Docker, Nginx, Prometheus, Grafana and AWS.
-- **Artificial intelligence:** I build applications on large language models that answer from real documents.
+- **Artificial intelligence:** I built [DevDocs AI](https://devdocs.elmostafakhartiti.site), an assistant that answers Docker questions from the documentation and shows its sources.
 
 I speak Arabic, English and French. **I'm looking for an internship in software engineering, DevOps or AI.**
 
@@ -26,11 +26,19 @@ I speak Arabic, English and French. **I'm looking for an internship in software 
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td colspan="2" valign="top">
       <h4><a href="https://github.com/mrfoxGN/transcendence">DevUP</a></h4>
       <p>A shared workspace for software teams, built by a team of five. I was project manager and handled DevOps: Docker Compose architecture, Nginx with HTTPS, monitoring, and automated backups with tested restores.</p>
       <p><code>Docker</code> <code>Nginx</code> <code>Prometheus</code> <code>Grafana</code></p>
       <p><a href="https://devup.elmostafakhartiti.site">Live demo</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://devdocs.elmostafakhartiti.site">DevDocs AI</a></h4>
+      <p>An AI assistant for Docker questions. It searches the documentation, writes an answer from what it finds, and lists its sources so you can check them.</p>
+      <p><code>LLM</code> <code>RAG</code></p>
+      <p><a href="https://devdocs.elmostafakhartiti.site">Live demo</a></p>
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/ELMO-KH/inception">Inception</a></h4>
