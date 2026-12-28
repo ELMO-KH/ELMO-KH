@@ -13,7 +13,7 @@
 
 ### About me
 
-I'm a software engineering student interested in DevOps, cloud and AI. I'm currently looking for an internship.
+I build, deploy and run applications, with a focus on DevOps, cloud and AI. I'm currently looking for an internship.
 
 ### Featured projects
 
