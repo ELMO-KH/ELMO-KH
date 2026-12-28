@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Software engineering student at 1337 School (UM6P), Morocco</b><br>
-  Systems programming · Web platforms · DevOps · AI
+  DevOps · Cloud · AI
 </p>
 
 <p align="center">
@@ -13,9 +13,7 @@
 
 ### About me
 
-I'm a software engineering student who enjoys building things and understanding how they work, from low-level C programs to web and AI applications.
-
-I'm currently looking for an internship.
+I'm a software engineering student interested in DevOps, cloud and AI. I'm currently looking for an internship.
 
 ### Featured projects
 
