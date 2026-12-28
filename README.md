@@ -13,14 +13,9 @@
 
 ### About me
 
-I like to know how software works at every level, from a system call in C to a web platform running on a server. At 1337, I learn by building complete projects, alone and in teams.
+I'm a software engineering student who enjoys building things and understanding how they work, from low-level C programs to web and AI applications.
 
-- **Systems and networking:** I co-wrote a Unix shell in C and built an IRC server in C++ that serves many clients over TCP.
-- **Web platforms:** I managed the five-person team behind DevUP, a project workspace built with React, NestJS and MySQL.
-- **DevOps and cloud:** I package, deploy and monitor applications with Docker, Nginx, Prometheus, Grafana and AWS.
-- **Artificial intelligence:** I built [DevDocs AI](https://devdocs.elmostafakhartiti.site), an assistant that answers Docker questions from the documentation and shows its sources.
-
-I speak Arabic, English and French. **I'm looking for an internship in software engineering, DevOps or AI.**
+I'm currently looking for an internship.
 
 ### Featured projects
 
