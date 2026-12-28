@@ -53,41 +53,6 @@ I build, deploy and run applications, with a focus on DevOps, cloud and AI. I'm 
   </tr>
 </table>
 
-### Commit log
-
-Selected commits from my work on [DevUP](https://github.com/mrfoxGN/transcendence).
-
-<table>
-  <tr>
-    <th align="left">Area</th>
-    <th align="left">Change</th>
-  </tr>
-  <tr>
-    <td><img src="assets/tags/monitoring.svg" width="92" height="22" alt="Monitoring"></td>
-    <td><a href="https://github.com/mrfoxGN/transcendence/commit/e0213f2d8062dc82a64939fd0ce80bf43800576f">Restore Gatus on dedicated HTTPS port 8443</a><br><sub><code>e0213f2</code> · 1 Dec 2026</sub></td>
-  </tr>
-  <tr>
-    <td><img src="assets/tags/backup.svg" width="68" height="22" alt="Backup"></td>
-    <td><a href="https://github.com/mrfoxGN/transcendence/commit/bfb8e0324d621a87c4fdf6285d8fda9741f90ad2">Back up uploaded files alongside MySQL snapshots</a><br><sub><code>bfb8e03</code> · 30 Nov 2026</sub></td>
-  </tr>
-  <tr>
-    <td><img src="assets/tags/backup.svg" width="68" height="22" alt="Backup"></td>
-    <td><a href="https://github.com/mrfoxGN/transcendence/commit/a1a2a76f3872442cb0e0e0271bf7e10aaf300c3e">Simplify MySQL backup and restore with Compose scheduling</a><br><sub><code>a1a2a76</code> · 23 Nov 2026</sub></td>
-  </tr>
-  <tr>
-    <td><img src="assets/tags/deploy.svg" width="66" height="22" alt="Deploy"></td>
-    <td><a href="https://github.com/mrfoxGN/transcendence/commit/bca61ce18253ef1c43cbfe394424e11462792f2d">Simplify deployment to one shared Nginx configuration</a><br><sub><code>bca61ce</code> · 21 Nov 2026</sub></td>
-  </tr>
-  <tr>
-    <td><img src="assets/tags/monitoring.svg" width="92" height="22" alt="Monitoring"></td>
-    <td><a href="https://github.com/mrfoxGN/transcendence/commit/ee94f85bd4ec5fc2d3e86b45d7ee76878b71c1e9">Configure production monitoring, SSL and backup recovery</a><br><sub><code>ee94f85</code> · 15 Nov 2026</sub></td>
-  </tr>
-  <tr>
-    <td><img src="assets/tags/deploy.svg" width="66" height="22" alt="Deploy"></td>
-    <td><a href="https://github.com/mrfoxGN/transcendence/commit/40e5232feabc421794d9c082f5e6ef3c80cd7e21">Add production deployment, monitoring, backups and backend CI</a><br><sub><code>40e5232</code> · 8 Nov 2026</sub></td>
-  </tr>
-</table>
-
 ### Tools I work with
 
 <p>
