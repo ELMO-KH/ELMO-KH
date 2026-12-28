@@ -1,34 +1,74 @@
-### Hi, I'm Elmostafa Khartiti
+<h1 align="center">Elmostafa Khartiti</h1>
 
-I'm a software engineering student at 1337 School (UM6P) in Morocco, focused on DevOps. I build the part between the code and the user: containers, reverse proxies, monitoring and backups. My foundation is C, C++ and Linux systems programming.
+<p align="center">
+  <b>DevOps-focused software engineering student at 1337 School (UM6P), Morocco</b><br>
+  Open to internship opportunities
+</p>
 
-**I'm open to internship opportunities.**
+<p align="center">
+  <a href="https://elmostafakhartiti.site"><img src="assets/portfolio.svg" height="32" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/elmostafa-khartiti/"><img src="assets/linkedin.svg" height="32" alt="LinkedIn"></a>
+  <a href="mailto:contact@elmostafakhartiti.site"><img src="assets/email.svg" height="32" alt="Email"></a>
+</p>
 
-[Portfolio](https://elmostafakhartiti.site) · [LinkedIn](https://www.linkedin.com/in/elmostafa-khartiti/) · [Email](mailto:contact@elmostafakhartiti.site)
+### About me
 
----
+I build the part between the code and the user: containers, reverse proxies, monitoring and backups. My foundation is C, C++ and Linux systems programming.
 
-#### Featured work
+### Featured projects
 
-**[DevUP](https://github.com/mrfoxGN/transcendence)**, a shared workspace for software teams · [live demo](https://devup.elmostafakhartiti.site)<br>
-Built by a team of five, where I was project manager and handled DevOps. I designed the Docker Compose architecture, set up Nginx with HTTPS, built the monitoring with Prometheus, Grafana and Gatus, and automated backups with tested restores.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/mrfoxGN/transcendence">DevUP</a></h4>
+      <p>A shared workspace for software teams, built by a team of five. I was project manager and handled DevOps: Docker Compose architecture, Nginx with HTTPS, monitoring, and automated backups with tested restores.</p>
+      <p><code>Docker</code> <code>Nginx</code> <code>Prometheus</code> <code>Grafana</code></p>
+      <p><a href="https://devup.elmostafakhartiti.site">Live demo</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/ELMO-KH/inception">Inception</a></h4>
+      <p>A containerized web infrastructure. Nginx, WordPress, MariaDB, Redis, FTP and Adminer each run in their own container, built from a custom Alpine image. Nginx is the only HTTPS entry point.</p>
+      <p><code>Docker Compose</code> <code>Nginx</code> <code>MariaDB</code> <code>Redis</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/ELMO-KH/minishell">Minishell</a></h4>
+      <p>A Unix shell written in C, built in a team of two.</p>
+      <p><code>C</code> <code>Unix</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/Ykabili/Cub3d">Cub3D</a></h4>
+      <p>A 3D maze renderer written in C, built in a team of two.</p>
+      <p><code>C</code> <code>Graphics</code></p>
+    </td>
+  </tr>
+</table>
 
-**[Inception](https://github.com/ELMO-KH/inception)**, a containerized web infrastructure<br>
-Nginx, WordPress and MariaDB, plus Redis, FTP and Adminer, each in its own container built from a custom Alpine image. Nginx is the only HTTPS entry point.
+### Tools I work with
 
-**[Minishell](https://github.com/ELMO-KH/minishell)**, a Unix shell in C, built in a team of two
+<p>
+  <img src="assets/icons/docker.svg" width="44" height="44" alt="Docker" title="Docker">
+  <img src="assets/icons/nginx.svg" width="44" height="44" alt="Nginx" title="Nginx">
+  <img src="assets/icons/linux.svg" width="44" height="44" alt="Linux" title="Linux">
+  <img src="assets/icons/aws.svg" width="44" height="44" alt="AWS" title="AWS">
+  <img src="assets/icons/prometheus.svg" width="44" height="44" alt="Prometheus" title="Prometheus">
+  <img src="assets/icons/grafana.svg" width="44" height="44" alt="Grafana" title="Grafana">
+  <img src="assets/icons/bash.svg" width="44" height="44" alt="Bash" title="Bash">
+  <img src="assets/icons/c.svg" width="44" height="44" alt="C" title="C">
+  <img src="assets/icons/cpp.svg" width="44" height="44" alt="C++" title="C++">
+  <img src="assets/icons/mysql.svg" width="44" height="44" alt="MySQL" title="MySQL">
+  <img src="assets/icons/redis.svg" width="44" height="44" alt="Redis" title="Redis">
+  <img src="assets/icons/git.svg" width="44" height="44" alt="Git" title="Git">
+</p>
 
-**[Cub3D](https://github.com/Ykabili/Cub3d)**, a 3D maze renderer in C, built in a team of two
+<details>
+<summary><b>More from the 1337 curriculum</b></summary>
+<br>
 
-#### Tools I work with
+- [philo](https://github.com/ELMO-KH/philo): threads and mutexes in C
+- [CPP-Modules](https://github.com/ELMO-KH/CPP-Modules): object-oriented C++
+- [push_swap](https://github.com/ELMO-KH/push_swap): sorting with two stacks
+- [minitalk](https://github.com/ELMO-KH/minitalk): messages over Unix signals
 
-| Area | Tools |
-| --- | --- |
-| Infrastructure | Docker, Docker Compose, Nginx, Linux, AWS EC2 |
-| Monitoring | Prometheus, Grafana, Gatus, cAdvisor |
-| Languages | C, C++, Bash |
-| Databases | MySQL, MariaDB, Redis |
-
-#### More from the 1337 curriculum
-
-[philo](https://github.com/ELMO-KH/philo) (threads and mutexes) · [CPP-Modules](https://github.com/ELMO-KH/CPP-Modules) (object-oriented C++) · [push_swap](https://github.com/ELMO-KH/push_swap) (sorting with two stacks) · [minitalk](https://github.com/ELMO-KH/minitalk) (Unix signals)
+</details>
